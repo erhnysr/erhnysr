@@ -3,4 +3,4 @@
   <a href="https://linkedin.com/in/erhnysr"><img src="https://img.shields.io/badge/LinkedIn-Erhan%20Yasar-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 </p>
 
-Independent builder. Shipping Coliseum on Arc and Basedrop on Base — both live, both open source below. Also contribute to hermes-agent, base/docs, and a few other repos when I hit something worth fixing.
+Independent builder. I maintain [Portage](https://github.com/erhnysr/portage), cross-chain USDC payout consolidation on Circle Gateway, live on Arc Network with its SDK on npm, and build Basedrop on Base. I also contribute upstream to hermes-agent, Miden, ClawRouter and DefiLlama when I hit something worth fixing.
